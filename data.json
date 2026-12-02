@@ -1,0 +1,465 @@
+{
+  "generatedAt": "2026-12-02T16:23:49.619Z",
+  "generatedAtWib": "2 Dec 2026, 23:23 WIB",
+  "source": "DexScreener public API (token-profiles/latest/v1 + latest/dex/tokens)",
+  "chain": "solana",
+  "note": "Holder counts are not provided by DexScreener's public API and are not guessed; see each token's Solscan page.",
+  "tokens": [
+    {
+      "address": "9cfd4sUnT89aeE2irhyonyTwDVBjZ6wpFvRaMnKapump",
+      "name": "SPEEDY 01",
+      "symbol": "SPD-01",
+      "pairAddress": "DRF1CHrVU8aXi2fLTnhsRTUxoF5jjveyVb2tAnxjiz6y",
+      "dex": "pumpfun",
+      "priceUsd": null,
+      "liquidityUsd": null,
+      "volume24h": null,
+      "txns24h": {
+        "buys": 14,
+        "sells": 16
+      },
+      "change5m": null,
+      "change1h": null,
+      "change24h": null,
+      "fdv": null,
+      "marketCap": null,
+      "pairCreatedAt": 1796228354000,
+      "links": {},
+      "holders": null
+    },
+    {
+      "address": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
+      "name": "BALUN",
+      "symbol": "BALUN",
+      "pairAddress": "H3eFqYZvtd4jcmcR5aBq5Xztc9nMHPa8111mGDMqw6ck",
+      "dex": "pumpswap",
+      "priceUsd": 0.00004152,
+      "liquidityUsd": 13882.05,
+      "volume24h": 64524.57,
+      "txns24h": {
+        "buys": 1143,
+        "sells": 950
+      },
+      "change5m": 43.58,
+      "change1h": 43.58,
+      "change24h": 43.58,
+      "fdv": 41454,
+      "marketCap": 41454,
+      "pairCreatedAt": 1796228317000,
+      "links": {
+        "website": "https://x.com/search?q=balun&src=typed_query",
+        "twitter": "https://x.com/balun"
+      },
+      "holders": null
+    },
+    {
+      "address": "6gKu5HcXZ7d9qkLxawYZWbaQUgAAvWbEc7jB1suPpump",
+      "name": "SPEEDY 01",
+      "symbol": "SPD-01",
+      "pairAddress": "BRLTYYvRrCWBA7Lsf6xWQHGEVz7yB1HexSLMFdnTweEm",
+      "dex": "pumpfun",
+      "priceUsd": null,
+      "liquidityUsd": null,
+      "volume24h": null,
+      "txns24h": {
+        "buys": 19,
+        "sells": 24
+      },
+      "change5m": null,
+      "change1h": null,
+      "change24h": null,
+      "fdv": null,
+      "marketCap": null,
+      "pairCreatedAt": 1796228212000,
+      "links": {},
+      "holders": null
+    },
+    {
+      "address": "AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp",
+      "name": "KINDNESS COIN",
+      "symbol": "KINDNESS",
+      "pairAddress": "Ef7SvTj7dpsRtGg8CWxR59oVsodNKq76dxnUgx4eiwDE",
+      "dex": "pumpswap",
+      "priceUsd": 0.0000464,
+      "liquidityUsd": 15014.84,
+      "volume24h": 100553.97,
+      "txns24h": {
+        "buys": 1413,
+        "sells": 1130
+      },
+      "change5m": -12.81,
+      "change1h": 52.41,
+      "change24h": 52.41,
+      "fdv": 46406,
+      "marketCap": 46406,
+      "pairCreatedAt": 1796227881000,
+      "links": {
+        "twitter": "https://x.com/drilladev/status/2128159824135221465"
+      },
+      "holders": null
+    },
+    {
+      "address": "5fMpPDbYWpXZfVAi4u9oeYPWey7FsCUpxMxbnFLALoof",
+      "name": "ALOOF",
+      "symbol": "ALOOF",
+      "pairAddress": "EWnbeZpZVQ9o6uKFHW8tL6qzQnNzJN5C8gXLGgNgVnox",
+      "dex": "meteoradbc",
+      "priceUsd": 0.00001409,
+      "liquidityUsd": null,
+      "volume24h": 11459.89,
+      "txns24h": {
+        "buys": 140,
+        "sells": 66
+      },
+      "change5m": 42.53,
+      "change1h": 525,
+      "change24h": 525,
+      "fdv": 14093.26,
+      "marketCap": 14093.26,
+      "pairCreatedAt": 1796227643000,
+      "links": {
+        "website": "https://aloof.site",
+        "twitter": "https://x.com/hajtrade"
+      },
+      "holders": null
+    },
+    {
+      "address": "6oc6n3Ry72KFjZk9UHcNZPiK6kAft7szgZSYDotjSrzU",
+      "name": "Memecoin",
+      "symbol": "MEME",
+      "pairAddress": "EcVXgwX61J19wfoGXL1ViJ4ZF5RutN8JoFKsD3pv7E1J",
+      "dex": "pumpfun",
+      "priceUsd": 0.000002094,
+      "liquidityUsd": null,
+      "volume24h": 53742.19,
+      "txns24h": {
+        "buys": 982,
+        "sells": 813
+      },
+      "change5m": -29.34,
+      "change1h": -53.32,
+      "change24h": -53.32,
+      "fdv": 2094.37,
+      "marketCap": 2094.37,
+      "pairCreatedAt": 1796227180000,
+      "links": {
+        "twitter": "https://x.com/Makayla_stylezz/status/2128156896586535391"
+      },
+      "holders": null
+    },
+    {
+      "address": "9LqKZYpSm5thQcniBAjrMUrU2hf1Xm7Bua6niuaLpump",
+      "name": "cupsey",
+      "symbol": "cupsey",
+      "pairAddress": "AmbAdkUyKhdV8cHo1yY7NemizYEiEGu4Fq7ojtCfFUA8",
+      "dex": "pumpfun",
+      "priceUsd": null,
+      "liquidityUsd": null,
+      "volume24h": null,
+      "txns24h": {
+        "buys": 4,
+        "sells": 2
+      },
+      "change5m": null,
+      "change1h": null,
+      "change24h": null,
+      "fdv": null,
+      "marketCap": null,
+      "pairCreatedAt": 1796226572000,
+      "links": {},
+      "holders": null
+    },
+    {
+      "address": "8AJxh6SYxzahnLEa5EdkVW9hAEBMX51ANUZPPruCpump",
+      "name": "Pumpv2Cat",
+      "symbol": "P2CAT",
+      "pairAddress": "677DDk2YkYwoUd9Muy9yCPAAiyxBKkXYb4ndExzLrW4q",
+      "dex": "pumpfun",
+      "priceUsd": null,
+      "liquidityUsd": null,
+      "volume24h": null,
+      "txns24h": {
+        "buys": 6,
+        "sells": 3
+      },
+      "change5m": null,
+      "change1h": null,
+      "change24h": null,
+      "fdv": null,
+      "marketCap": null,
+      "pairCreatedAt": 1796226527000,
+      "links": {},
+      "holders": null
+    },
+    {
+      "address": "21oKPDzAWVtwWNmZpD669PcphW6jN3beQAwrAZYWpump",
+      "name": "pumpcat",
+      "symbol": "PCAT",
+      "pairAddress": "DkZvizGd5XdRYCTuEU6MerFCYMHV3UkgJixVtGWhzGuV",
+      "dex": "pumpfun",
+      "priceUsd": null,
+      "liquidityUsd": null,
+      "volume24h": null,
+      "txns24h": {
+        "buys": 5,
+        "sells": 6
+      },
+      "change5m": null,
+      "change1h": null,
+      "change24h": null,
+      "fdv": null,
+      "marketCap": null,
+      "pairCreatedAt": 1796226437000,
+      "links": {},
+      "holders": null
+    },
+    {
+      "address": "9jNEeuEN9Q1AEuZz5CZnvFz8ZBFr8t8gvhLHds2Fpump",
+      "name": "pumpv2",
+      "symbol": "pumpv2",
+      "pairAddress": "C3Q5QbgyQuinEYAab6fZigc3x7oJfxQ9Ajugum2scpeM",
+      "dex": "pumpswap",
+      "priceUsd": 0.000002628,
+      "liquidityUsd": 2437.08,
+      "volume24h": 140251.6,
+      "txns24h": {
+        "buys": 2576,
+        "sells": 2340
+      },
+      "change5m": -10.94,
+      "change1h": -90.98,
+      "change24h": -90.98,
+      "fdv": 2623,
+      "marketCap": 2623,
+      "pairCreatedAt": 1796226109000,
+      "links": {
+        "website": "https://pumpv2.live/",
+        "twitter": "https://x.com/pumpdotv2"
+      },
+      "holders": null
+    },
+    {
+      "address": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
+      "name": "AICOIN",
+      "symbol": "AICOIN",
+      "pairAddress": "CgN5pDVdNLsCRdbL7RLr8u5cQmFqmPLR4GRgkNXckhep",
+      "dex": "pumpswap",
+      "priceUsd": 0.00006229,
+      "liquidityUsd": 17842.72,
+      "volume24h": 254527.77,
+      "txns24h": {
+        "buys": 5786,
+        "sells": 3422
+      },
+      "change5m": -7.07,
+      "change1h": 114,
+      "change24h": 114,
+      "fdv": 62290,
+      "marketCap": 62290,
+      "pairCreatedAt": 1796225782000,
+      "links": {
+        "website": "https://github.com/anthropics/evals/blob/main/advanced-ai-risk/human_generated_evals/coordinate-other-ais.jsonl#L389",
+        "twitter": "https://x.com/0xAmeri/status/2128149319161438350"
+      },
+      "holders": null
+    },
+    {
+      "address": "AUvCVJn6tVbNHrKTkJP9PjSyfuhJ8iUPi5ijDbqopump",
+      "name": "CHARITY",
+      "symbol": "CHARITY",
+      "pairAddress": "8obiQhJaNYtDLKBEHUKre2pQdh7LzdK9P1c5Hdc6J8kP",
+      "dex": "meteora",
+      "priceUsd": 0.000002535,
+      "liquidityUsd": 0.02,
+      "volume24h": 0.35,
+      "txns24h": {
+        "buys": 0,
+        "sells": 12
+      },
+      "change5m": null,
+      "change1h": -30.36,
+      "change24h": -71.59,
+      "fdv": 2535,
+      "marketCap": 2535,
+      "pairCreatedAt": 1796223988000,
+      "links": {
+        "website": "https://donatecharities.com",
+        "twitter": "https://x.com/DonateCharitys"
+      },
+      "holders": null
+    },
+    {
+      "address": "3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump",
+      "name": "Warren Buffett Legacy",
+      "symbol": "R.I.P-Buffett",
+      "pairAddress": "CAMwg2eks4cfv8VgX6Pdr2D23WDCTrRDTC3CXgniT5Rz",
+      "dex": "pumpswap",
+      "priceUsd": 0.000111,
+      "liquidityUsd": 22846.58,
+      "volume24h": 100255.58,
+      "txns24h": {
+        "buys": 12468,
+        "sells": 11317
+      },
+      "change5m": 8.49,
+      "change1h": 114,
+      "change24h": 268,
+      "fdv": 110908,
+      "marketCap": 110908,
+      "pairCreatedAt": 1796223891000,
+      "links": {
+        "twitter": "https://x.com/96nkxK/status/2128014058205200813?a=pvADPlMC7CrXoVyrT2g&s=20"
+      },
+      "holders": null
+    },
+    {
+      "address": "9a5dtyVvXy9goDk6on7ewmSsnudN5yFCrLnx2L2spump",
+      "name": "Just One Win",
+      "symbol": "Win",
+      "pairAddress": "6xefZ3qgL8d54r1M7ndLPg7nFzDAcoHSmoxivUxc5vVf",
+      "dex": "pumpfun",
+      "priceUsd": 0.000003539,
+      "liquidityUsd": null,
+      "volume24h": 54794.98,
+      "txns24h": {
+        "buys": 1216,
+        "sells": 867
+      },
+      "change5m": -35.88,
+      "change1h": -32.56,
+      "change24h": 16.19,
+      "fdv": 3539.83,
+      "marketCap": 3539.83,
+      "pairCreatedAt": 1796223867000,
+      "links": {
+        "twitter": "https://x.com/humanevolvd/status/2128143213102031206?a=ceQVUeNKO3RPUQNZ2RI&s=46"
+      },
+      "holders": null
+    },
+    {
+      "address": "94XahqeFPtsSaiCs9E63Xi9aWaktdEgPRyvbTzykpump",
+      "name": "Unity",
+      "symbol": "Unity",
+      "pairAddress": "YDEMDQswSu2TczWNkirJnkbbdNkCvbanYVw98aEvT6M",
+      "dex": "pumpswap",
+      "priceUsd": 0.00000168,
+      "liquidityUsd": 1671.38,
+      "volume24h": 95208.47,
+      "txns24h": {
+        "buys": 910,
+        "sells": 839
+      },
+      "change5m": -0.11,
+      "change1h": -70.19,
+      "change24h": -94.6,
+      "fdv": 1680,
+      "marketCap": 1680,
+      "pairCreatedAt": 1796223848000,
+      "links": {
+        "website": "https://useunity.app/",
+        "twitter": "https://x.com/UseUnityApp"
+      },
+      "holders": null
+    },
+    {
+      "address": "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump",
+      "name": "Blueberry",
+      "symbol": "Blueberry",
+      "pairAddress": "94X3LDUjGuZ9UuG5c5qvmcEVyBraTjJBic82N5vr6osN",
+      "dex": "pumpswap",
+      "priceUsd": 0.000001463,
+      "liquidityUsd": 1520.08,
+      "volume24h": 161518.46,
+      "txns24h": {
+        "buys": 5134,
+        "sells": 3060
+      },
+      "change5m": null,
+      "change1h": 0.59,
+      "change24h": -94.99,
+      "fdv": 1463,
+      "marketCap": 1463,
+      "pairCreatedAt": 1796222226000,
+      "links": {
+        "website": "https://www.azfamily.com/2026/12/02/cat-shipped-600-miles-home-after-getting-sealed-amazon-return-box/",
+        "twitter": "https://x.com/AaronFlynnX/status/2128135594459148568"
+      },
+      "holders": null
+    },
+    {
+      "address": "4QyhzLSdFTpZxpFNfJZDzGWVsx4DzB9yKqYNxx2Cpump",
+      "name": "Irarivo",
+      "symbol": "IRARIV",
+      "pairAddress": "GqNtKQ64qrXEVs8cF2FFJseZKkK69emT5y669S3zwjce",
+      "dex": "pumpfun",
+      "priceUsd": 0.000002375,
+      "liquidityUsd": null,
+      "volume24h": 15825.2,
+      "txns24h": {
+        "buys": 200,
+        "sells": 176
+      },
+      "change5m": -0.57,
+      "change1h": -43.93,
+      "change24h": 3.91,
+      "fdv": 2375.66,
+      "marketCap": 2375.66,
+      "pairCreatedAt": 1796221480000,
+      "links": {
+        "website": "https://irarivo.online",
+        "twitter": "https://x.com/Irarivo"
+      },
+      "holders": null
+    },
+    {
+      "address": "43VNhm13vikJgiQhon15PzXokZPBgH8sfNKBDkNHpump",
+      "name": "Saltmine",
+      "symbol": "SALT",
+      "pairAddress": "BETdpKcHjyBzwy4CakhEnbAPdouyHmouuGHpFLUwPkk5",
+      "dex": "pumpfun",
+      "priceUsd": 0.000002603,
+      "liquidityUsd": null,
+      "volume24h": 33953.46,
+      "txns24h": {
+        "buys": 598,
+        "sells": 411
+      },
+      "change5m": -74.61,
+      "change1h": -68.22,
+      "change24h": 6.69,
+      "fdv": 2603.03,
+      "marketCap": 2603.03,
+      "pairCreatedAt": 1796220544000,
+      "links": {
+        "website": "https://www.saltmineworld.xyz/",
+        "twitter": "https://x.com/saltmineworld"
+      },
+      "holders": null
+    },
+    {
+      "address": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw",
+      "name": "はむにぎり",
+      "symbol": "Hamunigiri",
+      "pairAddress": "4SxHduBdwpKhRMoVgWhuaHkCbGB1pFwfwCHv52RXGEh5",
+      "dex": "pumpswap",
+      "priceUsd": 0.0000181,
+      "liquidityUsd": 8388.13,
+      "volume24h": 30005.61,
+      "txns24h": {
+        "buys": 433,
+        "sells": 336
+      },
+      "change5m": -3.22,
+      "change1h": -0.55,
+      "change24h": 55.69,
+      "fdv": 18080,
+      "marketCap": 18080,
+      "pairCreatedAt": 1796083538000,
+      "links": {
+        "website": "https://www.toy-people.com/en/?p=117151",
+        "twitter": "https://x.com/hamunigiri/status/2126826514465608106?a=fa_8RGexcchTlTIbRhY&s=46"
+      },
+      "holders": null
+    }
+  ]
+}
