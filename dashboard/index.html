@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — New Solana Launches</title>
+<meta name="description" content="A radar for the newest token launches on Solana: price, liquidity, volume and a transparent risk score. Snapshot data, no live connection needed.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">◉</div>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p class="sub">New token launches on Solana, ranked newest first</p>
+    </div>
+  </div>
+  <div class="snap" id="snapshotLine">Loading snapshot…</div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Snapshot summary"></section>
+
+  <section class="controls" aria-label="Filters">
+    <label class="search">
+      <span class="sr">Search tokens</span>
+      <input id="search" type="search" placeholder="Search name, symbol or contract…" autocomplete="off">
+    </label>
+    <div class="seg" id="riskFilter" role="group" aria-label="Risk filter">
+      <button data-risk="All" class="on" type="button">All risks</button>
+      <button data-risk="Low" type="button">Low</button>
+      <button data-risk="Medium" type="button">Medium</button>
+      <button data-risk="High" type="button">High</button>
+    </div>
+    <label class="sort">
+      <span>Sort</span>
+      <select id="sort">
+        <option value="newest">Newest first</option>
+        <option value="liquidity">Liquidity (high → low)</option>
+        <option value="volume">Volume 24h (high → low)</option>
+        <option value="change1h">Price change 1h (high → low)</option>
+        <option value="risk">Risk score (high → low)</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="count" id="count"></p>
+  <section class="board" id="board" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No token matches this search / filter.</p>
+
+  <details class="how">
+    <summary>How the risk score works</summary>
+    <p id="formulaText"></p>
+    <ul>
+      <li><strong>Liquidity (0–30 pts):</strong> under $1,000 → 30; under $5,000 → 22; under $10,000 → 15; under $50,000 → 8; unknown → 25.</li>
+      <li><strong>Volume vs liquidity (0–10 pts):</strong> 24h volume over 10× the liquidity → 10; no volume reported → 5.</li>
+      <li><strong>Extreme price move (0–15 pts):</strong> largest 5m / 1h / 24h move over 100% → 15; over 50% → 10; over 25% → 5.</li>
+      <li><strong>Launch age (0–15 pts):</strong> under 1 hour old → 15; under 6 hours → 10; under 24 hours → 5.</li>
+      <li><strong>Public presence (0–10 pts):</strong> no website and no X account → 10; only one of them → 5.</li>
+      <li><strong>Missing price (0–10 pts):</strong> no USD price reported → 10.</li>
+    </ul>
+    <p>Scores 0–33 are <strong>Low</strong>, 34–66 <strong>Medium</strong>, 67–100 <strong>High</strong>. The score is a heuristic from public data only — it never proves a token is safe or a scam. Always check the contract on Solscan before touching a new launch.</p>
+  </details>
+
+  <details class="how">
+    <summary>About holder data</summary>
+    <p>Holder counts are <strong>not</strong> shown because DexScreener's free public API does not provide them, and this radar never guesses numbers. Each token's detail view links to its Solscan page, where you can check holders and top-holder concentration yourself.</p>
+  </details>
+</main>
+
+<footer>
+  <p id="footNote"></p>
+  <p class="warn">Not financial advice. This is a snapshot — prices on fresh launches move in minutes. Data: DexScreener public API. Do your own research.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
